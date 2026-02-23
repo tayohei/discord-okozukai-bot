@@ -1,0 +1,17 @@
+# 設定ファイル（機密情報を含むため除外）
+config.gs
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+
+# IDEs
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Logs
+*.log
